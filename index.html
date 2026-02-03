@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>탬맘 열무물김치</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon.png">
+
+
+    <!-- /* 원하는 높이로 스크롤시 아이콘나타나기 */ -->
+    <script src="../js/jquery-3.4.1.min.js"></script>
+    <script src="../js/script.js"></script>
+
+</head>
+
+<body>
+ 
+
+        <div class="container_wrap">
+            <div class="container">
+                <div class="tab-content">
+                    <p><img src="./images/tammam_1.png" alt="tammam_1"></p>
+                    <p><img src="./images/tammam_2.png" alt="tammam_2"></p>
+                    <p><img src="./images/tammam_3.png" alt="tammam_3"></p>
+                    <p><img src="./images/tammam_4.png" alt="tammam_4"></p>
+                    <p><img src="./images/tammam_5.png" alt="tammam_5"></p>
+                    
+                    <div class="gif">
+                        <p><img src="./images/tammam_6_1.gif" alt="tammam_6_1"></p>
+                        <p><img src="./images/tammam_6_2.gif" alt="tammam_6_2"></p>
+                    </div>
+                    
+                    <div class="section" id="home">
+                        <div id="video_wrap">
+                            <video class="video" muted preload="true" loop autoplay playsinline webkit-playsinline>
+                                <source src="./images/tammam_7.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+
+                    <p><img src="./images/tammam_8.png" alt="tammam_8"></p>
+                    <p><img src="./images/tammam_9.png" alt="tammam_9"></p>
+                    <p><img src="./images/tammam_10.png" alt="tammam_10"></p>
+                </div>
+            </div>
+        </div>
+
+
+
+
+<!-- /* 탑, 홈아이콘 버튼 */ -->
+
+
+<div class="fixed_box_1">
+		<a href="#top" class="top_btn"><!--href부분은 이미지를 감싼 div에 있는 id이름과 동일하게 설정.-->
+			<img src="images/top.png" alt="top">
+		</a>
+	</div>
+	<div class="fixed_box_2">
+		<a href="https://sammir114.github.io/portfolio/#projects" class="home_btn"><!--href부분은 이미지를 감싼 div에 있는 id이름과 동일하게 설정.-->
+			<img src="images/home.png" alt="home">
+		</a>
+	</div>
+
+
+	<!--이동시 부드럽게 이동시키기 위해 추가한 구문 시작. script쪽 전부 삭제가능.-->
+	<script src="https://code.jquery.com/jquery-1.12.4.min.js"
+		integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
+	<script>
+		$(function () {
+			$('a[href*="#"]:not([href="#"])').click(function () {
+				if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+					var target = $(this.hash);
+					target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+					if (target.length) {
+						$('html, body').animate({
+							scrollTop: target.offset().top
+						}, 500);//움직이는 시간 조정
+						return false;
+					}
+				}
+			});
+		});
+	</script>
+	<!--이동시 부드럽게 이동시키기 위해 추가한 구문 끝. 삭제가능.-->
+
+
+</body>
+</html>
